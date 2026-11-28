@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuilder",
+  "version": "${version}",
+  "name": "Auto Builder",
+  "description": "Loads a schematic, builds it automatically and buys missing materials from the auction house (cheapest listing first).",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.autobuilder.AutoBuilderMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
